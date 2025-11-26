@@ -166,7 +166,6 @@ hence,
 % Note that
 % \[J_1(a^*) \approx 0.519147497289466788140202640208624244569819046868.\]
 Hence, for $\rho\ge\rho_b$
-<<<<<<< HEAD
 \[\psi = -(\psi_o-\psi_b)a^*J_1(a^*)\ln\left(\frac{\rho}{\rho_b}\right) + \psi_b.\]
 
 \section{Total current}
@@ -233,31 +232,11 @@ and $a^*$ is the coordinate of a positive zero of $J_0$. Hence, the solution is 
 % \]
 % Hence,
 % \[\psi_b = \psi_oa^*J_1(a^*)\ln\left(\frac{d}{\rho_b}\right).\]
-=======
-\[\psi = -\psi_oa^*J_1(a^*)\ln\left(\frac{\rho}{\rho_b}\right).\]
-
-\section{Full solution}
-
-Now we will write our solution for $\psi$ in the form we will use in RTGSFIT. We will set $\psi = 0$ at $(R, Z) = (0, 0)$. Let
-\[d = \sqrt{R_o^2-z_o^2}.\]
-Hence, for $\rho \ge \rho_b$
-\[\begin{aligned}
-\psi &= -\psi_oa^*J_1(a^*)\left[\ln\left(\frac{\rho}{\rho_b}\right)-\ln\left(\frac{d}{\rho_b}\right)\right] \\
-&= -\psi_oa^*J_1(a^*)\ln\left(\frac{\rho}{d}\right)
-\end{aligned}\]
-and for $\rho\le\rho_b$
-\[
-\psi = \psi_oJ_0\left(a^*\frac{\rho}{\rho_b}\right) +\psi_oa^*J_1(a^*)\ln\left(\frac{d}{\rho_b}\right).
-\]
-Hence,
-\[\psi_b = \psi_oa^*J_1(a^*)\ln\left(\frac{d}{\rho_b}\right).\]
->>>>>>> c39e690 (Uploading everything)
 
 \section{Magnetic field}
 
 The magnetic field is given by
 \[\begin{aligned} 
-<<<<<<< HEAD
     B_R &= B_\theta \vec{\hat{\theta}}\cdot \vec{\hat{R}} \\
     &= -\frac{1}{R}\sin(\theta) \frac{d\psi}{d\rho} \\
     &= -\frac{1}{R}\frac{z - z_o}{\rho}\frac{d\psi}{d\rho}
@@ -271,20 +250,5 @@ B_z &= B_\theta \vec{\hat{\theta}}\cdot \vec{\hat{z}} \\
 % B_\theta &= -\sin(\theta)B_R + \cos(\theta)B_z \\
 % &= -\frac{1}{R}\frac{d\psi}{d\rho}.
 % \end{aligned}\]
-=======
-    B_R &= \frac{1}{R}\frac{\partial \psi}{\partial z} \\
-    &= -\frac{1}{R}\sin(\theta) \frac{d\psi}{d\rho}
-\end{aligned}\]
-\[\begin{aligned} 
-B_z &= -\frac{1}{R}\frac{\partial \psi}{\partial R} \\
-&= -\frac{1}{R}\cos(\theta)\frac{d\psi}{d\rho}.
-\end{aligned}\]
-\[\begin{aligned}
-B_\theta &= -\sin(\theta)B_R + \cos(\theta)B_z \\
-&= -\frac{1}{R}\frac{d\psi}{d\rho}.
-\end{aligned}\]
-Note that for $R_0\rightarrow\infty$
-\[\frac{R_0}{R_0+\Delta R} \rightarrow 1.\]
->>>>>>> c39e690 (Uploading everything)
 
 \end{document}
